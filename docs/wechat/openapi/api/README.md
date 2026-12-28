@@ -213,7 +213,7 @@ TechGrow 官方已开源基于 OpenAPI 的 [Java 版后端项目](https://github
 }
 ```
 
-## 错误码详情
+## 业务状态码列表
 
 在 OpenAPI 接口返回的数据中，约定使用 `code` 字段表示业务状态代码。特别注意，为了兼容已开源的 Hexo、VitePress、VuePress 等引流插件，必须遵循以下的规则。
 
@@ -227,7 +227,7 @@ TechGrow 官方已开源基于 OpenAPI 的 [Java 版后端项目](https://github
 | 410          | 曾取消关注微信公众号 |
 | 502          | 非法参数传递         |
 
-## 状态码详情
+## HTTP 状态码列表
 
 在调用 OpenAPI 接口时，约定使用不同的 HTTP 状态码来表示请求的处理状态。特别注意，为了兼容已开源的 Hexo、VitePress、VuePress 等引流插件，必须遵循以下的规则。
 
