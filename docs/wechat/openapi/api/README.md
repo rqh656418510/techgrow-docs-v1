@@ -8,7 +8,7 @@ description: OpenAPI 接口
 在日常使用中，如果 TechGrow 官方的后台管理功能不能满足您的需求，那么可以基于 OpenAPI 开发并私有化部署自己的后端服务。反之，您甚至还可以在 TechGrow 官方后端服务的基础上，基于 OpenAPI 独立开发自己的前端引流插件。
 
 ::: tip 基于 OpenAPI 的开源代码
-TechGrow 官方已开源基于 OpenAPI 的 [Java 版后端项目](https://github.com/rqh656418510/techgrow-openapi-java)。简单私有化部署 Java 后端服务后，就可以无缝接入已开源的引流插件，不限于 Hexo、VuePress 等引流插件。
+TechGrow 官方已开源基于 OpenAPI 的 [Java 版后端项目](https://github.com/rqh656418510/techgrow-openapi-java)。简单私有化部署 Java 后端服务后，就可以无缝接入已开源的引流插件，不限于 Hexo、VitePress、VuePress 等引流插件。
 :::
 
 ## 接口列表
@@ -215,7 +215,7 @@ TechGrow 官方已开源基于 OpenAPI 的 [Java 版后端项目](https://github
 
 ## 错误码详情
 
-在 OpenAPI 接口返回的数据中，约定使用 `code` 字段表示业务状态代码。特别注意，为了兼容已开源的 Hexo、VuePress 等引流插件，必须遵循以下的规则。
+在 OpenAPI 接口返回的数据中，约定使用 `code` 字段表示业务状态代码。特别注意，为了兼容已开源的 Hexo、VitePress、VuePress 等引流插件，必须遵循以下的规则。
 
 | 业务状态代码 | 状态描述             |
 | ------------ | -------------------- |
@@ -229,7 +229,7 @@ TechGrow 官方已开源基于 OpenAPI 的 [Java 版后端项目](https://github
 
 ## 状态码详情
 
-在调用 OpenAPI 接口时，约定使用不同的 HTTP 状态码来表示请求的处理状态。特别注意，为了兼容已开源的 Hexo、VuePress 等引流插件，必须遵循以下的规则。
+在调用 OpenAPI 接口时，约定使用不同的 HTTP 状态码来表示请求的处理状态。特别注意，为了兼容已开源的 Hexo、VitePress、VuePress 等引流插件，必须遵循以下的规则。
 
 | HTTP 状态代码 | 状态描述         |
 | ------------- | ---------------- |

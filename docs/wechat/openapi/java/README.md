@@ -5,7 +5,7 @@ description: Java 开源项目
 
 ## 前言
 
-TechGrow 官方已开源基于 OpenAPI 的 [Java 版后端项目](https://github.com/rqh656418510/techgrow-openapi-java)。简单私有化部署 Java 后端服务后，就可以无缝接入已开源的引流插件，不限于 Hexo、VuePress 等引流插件。值得一提的是，您也可以在开源后端项目的基础上，二次开发自己所需要的功能。
+TechGrow 官方已开源基于 OpenAPI 的 [Java 版后端项目](https://github.com/rqh656418510/techgrow-openapi-java)。简单私有化部署 Java 后端服务后，就可以无缝接入已开源的引流插件，不限于 Hexo、VitePress、VuePress 等引流插件。值得一提的是，您也可以在开源后端项目的基础上，二次开发自己所需要的功能。
 
 ## 接口实现
 
@@ -381,10 +381,10 @@ docker-compose up -d
 
 ## 接入引流插件
 
-当基于 OpenAPI 的 Java 后端服务部署完成后，就可以通过开源引流插件的 `baseUrl` 配置参数无缝接入它，不限于 Hexo、VuePress 等插件。
+当基于 OpenAPI 的 Java 后端服务部署完成后，就可以通过开源引流插件的 `baseUrl` 配置参数无缝接入它，不限于 Hexo、VitePress、VuePress 等插件。
 
 ::: warning 特别注意
-如果您使用的是 Hexo、VuePress 等引流插件，请卸载旧版插件，然后再安装最新版的插件，否则引流插件的 `baseUrl` 配置参数可能会不生效。另外，请确保公网能正常访问 Java 后端服务，否则引流插件无法调用 Java 后端服务的接口。
+如果您使用的是 Hexo、VitePress、VuePress 等引流插件，请卸载旧版插件，然后再安装最新版的插件，否则引流插件的 `baseUrl` 配置参数可能会不生效。另外，请确保公网能正常访问 Java 后端服务，否则引流插件无法调用 Java 后端服务的接口。
 :::
 
 ### HTML 代码的接入
