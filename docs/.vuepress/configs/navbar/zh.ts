@@ -12,6 +12,10 @@ module.exports = [
         link: '/wechat/tutorial/hexo/'
       },
       {
+        text: 'VitePress 博客',
+        link: 'https://github.com/cunyu1943/vitepress-plugin-readmore/blob/main/README.md'
+      },
+      {
         text: 'VuePress v1 博客',
         link: '/wechat/tutorial/vuepress/'
       },
@@ -28,6 +32,10 @@ module.exports = [
       {
         text: 'Hexo 插件',
         link: 'https://github.com/rqh656418510/hexo-readmore',
+      },
+      {
+        text: 'VitePress 插件',
+        link: 'https://github.com/cunyu1943/vitepress-plugin-readmore',
       },
       {
         text: 'VuePress v1 插件',
@@ -60,6 +68,10 @@ module.exports = [
       {
         text: 'Hexo 博客',
         link: 'https://www.techgrow.cn/posts/52f22f9b.html'
+      },
+      {
+        text: 'VitePress 博客',
+        link: 'https://cunyu1943.github.io/blog/daily-share/202612'
       },
       {
         text: 'VuePress v1 博客',

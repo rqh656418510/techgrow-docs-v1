@@ -5,7 +5,7 @@ description: 博客引流微信公众号
 
 ## 前言
 
-博客将流量导向微信公众号很简单，可以使用 [TechGrow](https://open.techgrow.cn) 的免费引流工具实现，用户扫码关注微信公众号后可以解锁全站文章，让微信公众号的粉丝数躺着增长。博客手动整合引流工具，只需六步就可以搞定，适用于各类主流博客或者个人网站（比如 [Halo](https://github.com/halo-dev/halo)）。
+博客将流量导向微信公众号很简单，可以使用 [TechGrow](https://open.techgrow.cn) 的免费引流工具实现，用户扫码关注微信公众号后可以解锁全站文章，让微信公众号的粉丝数躺着增长。博客手动整合引流工具，只需六步就可以搞定，适用于各类主流博客或者个人网站（比如 [WordPress](https://github.com/WordPress/WordPress)、[Halo](https://github.com/halo-dev/halo)）。
 
 ::: tip 提示
 本文将以 Hexo 的 NexT 主题博客举例，重点介绍博客如何手动整合 [TechGrow](https://open.techgrow.cn) 的免费引流工具。
